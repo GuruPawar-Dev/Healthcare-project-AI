@@ -4,6 +4,16 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+# Environment variables
+.env
+
+# Build files
+target/
+build/
+
+# Logs
+*.log
+
 ### STS ###
 .apt_generated
 .classpath
